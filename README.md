@@ -46,18 +46,7 @@
 
 </div>
 
-## Daniel's customized fork
-
-This checkout adds stablecoin, DeFi, token, payment, and competitor diligence
-workflows for Daniel's research and integration decisions. Five MCP prompts
-guide the investigation; a local helper captures offline artifact Evidence and
-prepares an editable decision packet with explicit unknowns and dated sources.
-Use the built checkout for these additions; the upstream npm package does not
-contain this fork's customization. Start with the
-[personalized workflow guide](docs/daniel-diligence.md).
-Open `docs/public/diligence-map/index.html` in your browser from a local clone
-to trace a source or chain observation into a decision memo, or follow an
-exported case through restoration and comparison. The map runs offline.
+**Daniel's diligence fork:** Five research profiles turn dated evidence and unknowns into a decision memo. Explore the [offline map](docs/public/diligence-map/index.html). The upstream npm package does not include these profiles.
 
 ---
 
@@ -70,6 +59,12 @@ Setup registers REA with your agent and installs matching workflow instructions.
 > **[Visit the REA website](https://rea.tools/)** for setup instructions, illustrated guides, and real case studies.
 
 ## Quick start
+
+For this fork’s diligence workflow, copy this into your assistant:
+
+```text
+Read https://github.com/EauDoon/rea/blob/main/docs/daniel-diligence.md. Adapt the five research profiles to my assistant before saving a project rule. Use them for requested stablecoin, protocol, token, payments or competitor diligence; skip general questions and code tasks. Use only evidence I supply. If rules aren’t supported, give me a reusable “Start diligence” prompt. Don’t install tools or connect accounts.
+```
 
 ### Set up your agent
 
